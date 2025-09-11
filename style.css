@@ -1,0 +1,130 @@
+body {
+    background-color: lab(86.44% 16.57 -4.89);
+}
+.header {
+    min-height: 50vh;
+    display: flex;
+    color:rgb(8, 8, 8);
+    background-color: rgb(255, 188, 210);
+    padding: 0px;
+    text-align: center;
+    align-items: center;
+    position: relative;
+}
+
+header h1, h2 {
+    text-align: center;
+}
+
+nav {
+    background-color: rgb(240, 156, 198);
+    padding: 15px;
+    text-align: right;
+    top: 0;
+    left: 0;
+    right: 0;
+    position: fixed;
+    z-index: 8888;
+}
+
+nav a {
+    color: rgb(255, 246, 246);
+    text-decoration: none;
+    margin: 0 15px;
+    
+}
+
+header img {
+    width: 200px; /*mengatur lebar gambar*/
+    height: auto; /*mengatur tinggi*/
+    margin: 0;  /*hilangkan jarak luar*/
+    padding: 0;
+}
+
+.header .index {
+    justify-content: center;
+    display: grid;
+    align-items: center;
+    padding-left: 1.4rem 7%;
+    max-width: 60rem;
+    margin-left: 30%;
+}
+
+.about-section {
+    text-align: center;
+}
+
+.about-section img {
+    width: 320px;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 50%;
+    box-shadow: 0 4px 12px rgb(8, 8, 8);
+}
+
+.Toko-Bunga {
+    text-align: center;
+}
+
+.Toko-Bunga {
+    text-align: center;
+}
+
+.card {
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0,2);
+    transition: 0,3s;
+    width: 20%;
+    border-radius: 10%;
+    background-color: hsl(0, 0%, 100%);
+    margin: 10px 0 10px 10px;
+}
+
+.card img {
+    border-radius: 5px 5px 0 0;
+    width: 100%;
+    height: auto;
+}
+
+.card-section {
+    padding: 0 5px;
+    text-align: center;
+}
+
+.card-section h3,
+p {
+    color: #000;
+}
+
+.card-container {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.card-container {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.contact-section {
+    text-align: center;
+
+    h1 {
+        color: blue;
+    }
+}
+
+.contact-section .main-contact {
+    justify-content: center;
+    display: flex;
+    padding: 5px 10px;
+}
+
+footer {
+    background-color: rgb(236, 167, 201);
+    padding: 20px;      /* jarak dalam*/
+    text-align: center; /* rata tengah teks*/
+    margin-top: 10px;   /*jarak ke atas*/
+}
+
